@@ -9,6 +9,8 @@ A personal 2027 planner: soft pinks, lilacs, watercolor-inspired accents, and sp
 - Journal entries and a gratitude page
 - Simple income / expenses / savings overview in INR
 - Sticky-note style notes
+- Twelve monthly chapter covers with numbered month navigation (artwork slots ready for your images)
+- Downloadable JSON backup of planner data
 - Responsive layout for desktop, tablet and mobile
 - Browser-local persistence with localStorage
 
@@ -18,6 +20,9 @@ A personal 2027 planner: soft pinks, lilacs, watercolor-inspired accents, and sp
 - Interface: DM Sans
 
 Fonts load from Google Fonts. Parisienne is distributed under the SIL Open Font License 1.1; confirm current details on its Google Fonts specimen.
+
+## Add your monthly artwork
+Place one image per month in `public/months/` using these filenames: `january.webp`, `february.webp`, `march.webp`, `april.webp`, `may.webp`, `june.webp`, `july.webp`, `august.webp`, `september.webp`, `october.webp`, `november.webp`, and `december.webp`. The planner already has twelve matching chapter slots; the images can be added later without changing the app code. The year-journey background belongs at `public/journey.webp`.
 
 ## Run locally
 1. npm install
