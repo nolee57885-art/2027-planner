@@ -17,3 +17,20 @@
 .intro-money{background:radial-gradient(ellipse at 86% 25%,#d9e6d8 0,transparent 42%),linear-gradient(110deg,#f0f1e8,#f5e8f0)}
 .intro-notes{background:radial-gradient(ellipse at 87% 25%,#d5e2f1 0,transparent 42%),linear-gradient(110deg,#eaf0f8,#f4e9f3)}
 .intro .eyebrow,.intro h1,.intro p{position:relative;z-index:1}
+
+/* 2027 winding-road journey progress */
+.journey-card{margin-top:16px;border:1px solid #eadfe9;border-radius:18px;overflow:hidden;background:#fffdfd;box-shadow:0 8px 26px #6c52600a}
+.journey-top{display:flex;align-items:center;justify-content:space-between;padding:17px 21px 10px}
+.journey-top h3{font:500 18px 'Playfair Display';margin:5px 0;color:#66566a}
+.journey-top p{font-size:10px;color:#a294a5;margin:0}
+.journey-top>strong{font:500 28px 'Playfair Display';color:#a17ba4}
+.journey-top>strong small{font:11px 'DM Sans';margin-left:2px}
+.journey-scene{height:210px;position:relative;overflow:hidden;background-image:linear-gradient(180deg,#ffffff05 0%,#382e3740 100%),url('/journey.webp');background-size:cover;background-position:center 58%;border-top:1px solid #f2eaf1;border-bottom:1px solid #eee4ed}
+.journey-person{position:absolute;width:24px;height:34px;transform:translate(-50%,50%);z-index:2;transition:left .9s ease,bottom .9s ease;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 2px 2px #26302470)}
+.journey-person span{font-size:18px;line-height:16px;color:#392d32}
+.journey-person i{width:11px;height:19px;background:#392d32;border-radius:5px 5px 3px 3px;display:block;position:relative}
+.journey-person i:after{content:'';position:absolute;left:1px;bottom:-5px;width:4px;height:7px;background:#392d32;box-shadow:5px 0 #392d32}
+.journey-track{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#fff9;border-radius:4px}
+.journey-track i{height:100%;display:block;background:#b78bb4;box-shadow:0 0 10px #fff;transition:width .9s ease}
+.journey-bottom{display:flex;justify-content:space-between;padding:9px 18px;color:#a993a9;font-size:8px;letter-spacing:1.2px;font-weight:700}
+@media(max-width:760px){.journey-scene{height:190px;background-position:center 58%}.journey-top h3{font-size:16px}}
