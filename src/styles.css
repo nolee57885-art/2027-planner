@@ -5,3 +5,15 @@
 @media(max-width:420px){.top-right{gap:7px}.crumb{font-size:10px}.date-pill{letter-spacing:0}.hero-art{right:-32%;width:75%}.goal-grid,.money-grid,.notes-grid{grid-template-columns:1fr}.habit-head,.habit-line{grid-template-columns:minmax(80px,1fr) repeat(7,24px);gap:3px}.habit-check{width:21px;height:21px}.habit-line{font-size:9px}.habit-head{font-size:8px}.habit-foot{display:grid;gap:6px}.footer span:last-child{display:none}}
 
 .week-grid button{border:0;cursor:pointer}.week-grid button.selected-week{background:#f1e5f0;color:#98739b}.week-grid button:hover{background:#f6edf5}
+
+/* Individual chapter-opening washes */
+.intro{position:relative;isolation:isolate;overflow:hidden;border-radius:17px;padding:17px 21px 19px;min-height:132px;display:flex;flex-direction:column;justify-content:center}
+.intro:after{content:'✿';position:absolute;z-index:-1;right:7%;top:-25px;font:112px Georgia;color:#c48fb3;opacity:.22;transform:rotate(-18deg)}
+.intro:before{content:'✧  ☾  ✧';position:absolute;z-index:-1;right:9%;bottom:13px;font:22px Georgia;color:#a98ab6;opacity:.34;letter-spacing:13px}
+.intro-planner{background:radial-gradient(ellipse at 85% 30%,#e9d5f0 0,transparent 42%),linear-gradient(110deg,#f8e8f0,#f1eafb)}
+.intro-journal{background:radial-gradient(ellipse at 88% 25%,#f2cbdc 0,transparent 40%),linear-gradient(110deg,#f9e8ee,#f3e8f3)}
+.intro-goals{background:radial-gradient(ellipse at 85% 28%,#d9c8ed 0,transparent 42%),linear-gradient(110deg,#eee6f7,#f7e9f1)}
+.intro-habits{background:radial-gradient(ellipse at 88% 25%,#f5d7cb 0,transparent 42%),linear-gradient(110deg,#f9eee9,#f3e8f4)}
+.intro-money{background:radial-gradient(ellipse at 86% 25%,#d9e6d8 0,transparent 42%),linear-gradient(110deg,#f0f1e8,#f5e8f0)}
+.intro-notes{background:radial-gradient(ellipse at 87% 25%,#d5e2f1 0,transparent 42%),linear-gradient(110deg,#eaf0f8,#f4e9f3)}
+.intro .eyebrow,.intro h1,.intro p{position:relative;z-index:1}
