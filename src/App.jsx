@@ -1,4 +1,4 @@
-import {useEffect,useMemo,useState} from 'react';
+import React,{useEffect,useMemo,useState} from 'react';
 import {CalendarDays,Check,ChevronLeft,ChevronRight,Heart,Home,BookHeart,Target,Wallet,NotebookPen,Plus,MoonStar,Sparkles,Sun,Flower2,TrendingUp,Trash2,X,ListChecks} from 'lucide-react';
 const KEY='virgo-moon-planner-2027';
 const seed={tasks:[{id:1,text:'Set my intentions for the day',done:true,date:'2027-01-01'},{id:2,text:'Move my body for 20 minutes',done:false,date:'2027-01-01'},{id:3,text:'Make space for something creative',done:false,date:'2027-01-01'}],habits:[{id:1,name:'Drink enough water',days:[true,true,false,true,false,false,false]},{id:2,name:'Read a little',days:[true,false,true,false,false,false,false]},{id:3,name:'Movement',days:[false,true,true,false,false,false,false]},{id:4,name:'Journal',days:[true,true,false,false,false,false,false]}],goals:[{id:1,title:'Make time for myself',category:'Personal',progress:35},{id:2,title:'Grow my skills',category:'Career',progress:20},{id:3,title:'Build a savings cushion',category:'Money',progress:15}],entries:[],notes:[],income:0,expenses:0,gratitude:''};
