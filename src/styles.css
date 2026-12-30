@@ -34,3 +34,13 @@
 .journey-track i{height:100%;display:block;background:#b78bb4;box-shadow:0 0 10px #fff;transition:width .9s ease}
 .journey-bottom{display:flex;justify-content:space-between;padding:9px 18px;color:#a993a9;font-size:8px;letter-spacing:1.2px;font-weight:700}
 @media(max-width:760px){.journey-scene{height:190px;background-position:center 58%}.journey-top h3{font-size:16px}}
+
+/* Monthly chapter cards; add artwork later in public/months/<month>.webp */
+.backup-label{font-size:8px;letter-spacing:1px;margin-right:5px;color:#a88ba8;font-weight:700}
+.month-chapter{min-height:170px;border-radius:17px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:space-between;padding:22px 25px;margin:-8px 0 18px;background-color:#f0e6f2;background-image:linear-gradient(90deg,#f9edf3ed 0%,#f7edf3d9 42%,#f5edf340 100%),var(--chapter-image);background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px #ffffff80}
+.chapter-copy{position:relative;z-index:1}.chapter-copy>span{font-size:8px;letter-spacing:1.6px;color:#9c829e;font-weight:700}.chapter-copy h2{font:500 29px 'Playfair Display';color:#655469;margin:8px 0 5px}.chapter-copy h2 em{font:32px 'Parisienne';color:#a47ca6}.chapter-copy p{font-size:10px;color:#927f95;margin:0}
+.month-dots{display:grid;grid-template-columns:repeat(4,30px);gap:7px;position:relative;z-index:1}
+.month-dots button{width:30px;height:30px;border-radius:50%;border:1px solid #ffffffbd;background:#fff9;color:#927d98;font-size:8px}
+.month-dots button.chosen{background:#a987ad;color:#fff;border-color:#a987ad;box-shadow:0 3px 9px #94749a55}
+.chapter-january{background-color:#f4e8ef}.chapter-february{background-color:#eee8f6}.chapter-march{background-color:#e9f0e5}.chapter-april{background-color:#f7e9e7}.chapter-may{background-color:#e8f0e9}.chapter-june{background-color:#e5edf4}.chapter-july{background-color:#e7f0eb}.chapter-august{background-color:#f5eadc}.chapter-september{background-color:#eee8f1}.chapter-october{background-color:#f2e4dc}.chapter-november{background-color:#e8e8ed}.chapter-december{background-color:#eee7f3}
+@media(max-width:760px){.month-chapter{min-height:155px;padding:17px}.chapter-copy h2{font-size:24px}.month-dots{grid-template-columns:repeat(4,26px);gap:5px}.month-dots button{width:26px;height:26px}.backup-label{display:none}}
