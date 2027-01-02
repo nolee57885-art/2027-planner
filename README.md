@@ -21,7 +21,8 @@ A personal 2027 planner: soft pinks, lilacs, watercolor-inspired accents, and sp
 - Reading, sleep, dreams, meditation, mood and energy trackers
 - Monthly reviews with task, journal, memory, sleep, meditation, reading and mood statistics
 - Four-quarter year journey with interactive milestone checklists and beginning/mid-year/year-end letters
-- Lunar observatory with 2027 astronomical moon phase times in IST, Pune Amavasya/Purnima tithi timings, curated Pune festival dates and a separate personal auspicious-date layer
+- Lunar observatory with 2027 astronomical moon phase times in IST, Pune Amavasya/Purnima tithi timings, a wider curated Pune/Marathi list of Ekadashi, Sankashti, major festivals and seasonal observances, plus a separate personal auspicious-date layer
+- Dedicated twelve-month photograph library and separate year-journey background, stored locally in browser IndexedDB
 
 ## Typography
 - Script accent: [Parisienne](https://fonts.google.com/specimen/Parisienne), a free Google Fonts script with an elegant, flowing handwritten character. It is a visual substitute for HALIMUN, not an exact match.
@@ -49,11 +50,11 @@ Place one image per month in `public/months/` using these filenames: `january.we
 - The planner intentionally distinguishes the astronomical phase instant from local tithi/observance dates. It is not a full daily Panchang: daily Nakshatra, Yoga, Karana, sunrise/sunset, Rahu Kalam and tradition-specific muhurta are not yet calculated for every date. Festival and vrat dates may vary by tradition; verify important religious observances with your preferred local Panchang.
 
 ## Data and privacy
-Entries are stored in the current browser localStorage. Backup and restore are available, but there is no account-based cloud sync yet. Photo uploads are stored as browser data and should be kept small; repeated large image uploads can reach browser storage limits. Keep regular JSON backups. Avoid entering highly sensitive information.
+Planner entries are stored in the current browser localStorage. Photographs are resized and stored in the same browser's IndexedDB. There is no account-based cloud sync; data and photos do not automatically appear on another device. JSON backup/restore covers planner data; keep original photos separately. Keep regular backups. Avoid entering highly sensitive information.
 
 ## Remaining enhancements
 - Optional authenticated cloud sync across devices
-- Full daily Panchang data and tradition-specific muhurta calculations
-- Browser notification reminders (requires permission and service-worker support)
+- Full daily Panchang data (daily Nakshatra, Yoga, Karana, sunrise/sunset, Rahu Kalam and tradition-specific muhurta) remains outside the current curated important-date calendar
+- In-app push notifications (a separate calendar reminder can be used instead)
 - More complete budget categories and expense history
 - Seasonal chapter photography and year-journey artwork supplied by the user
